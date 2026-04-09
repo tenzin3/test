@@ -1,0 +1,29 @@
+[
+  {
+    "id": "spanish-starter",
+    "title": "Spanish Starter",
+    "languagePair": "English → Spanish",
+    "color": "from-emerald-400 to-teal-500",
+    "description": "Build confident basics with practical phrases and everyday vocabulary.",
+    "units": [
+      {
+        "id": "unit-1",
+        "title": "Greetings & Basics",
+        "order": 1,
+        "lessonIds": ["lesson-1", "lesson-2", "lesson-3"]
+      },
+      {
+        "id": "unit-2",
+        "title": "Food & Ordering",
+        "order": 2,
+        "lessonIds": ["lesson-4", "lesson-5", "lesson-6"]
+      },
+      {
+        "id": "unit-3",
+        "title": "Travel Essentials",
+        "order": 3,
+        "lessonIds": ["lesson-7", "lesson-8", "lesson-9"]
+      }
+    ]
+  }
+]

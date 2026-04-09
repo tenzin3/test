@@ -1,0 +1,37 @@
+[
+  {"id":"ex-1","lessonId":"lesson-1","type":"multiple_choice","prompt":"How do you say 'Hello'?","options":["Hola","Gracias","Adiós","Lo siento"],"correctAnswer":"Hola"},
+  {"id":"ex-2","lessonId":"lesson-1","type":"fill_blank","prompt":"Fill in the missing word.","sentenceTemplate":"___ means 'goodbye'.","options":["Adiós","Hola","Perdón"],"correctAnswer":"Adiós"},
+  {"id":"ex-3","lessonId":"lesson-1","type":"word_match","prompt":"Match each English word to Spanish.","pairs":[{"left":"Hello","right":"Hola"},{"left":"Goodbye","right":"Adiós"},{"left":"Please","right":"Por favor"}]},
+
+  {"id":"ex-4","lessonId":"lesson-2","type":"multiple_choice","prompt":"How do you say 'Thank you'?","options":["Gracias","De nada","Por favor","Perdón"],"correctAnswer":"Gracias"},
+  {"id":"ex-5","lessonId":"lesson-2","type":"fill_blank","prompt":"Choose the best phrase.","sentenceTemplate":"When apologizing, say: ___","options":["Perdón","Hola","Hasta luego"],"correctAnswer":"Perdón"},
+  {"id":"ex-6","lessonId":"lesson-2","type":"word_match","prompt":"Match common polite phrases.","pairs":[{"left":"Please","right":"Por favor"},{"left":"You're welcome","right":"De nada"},{"left":"Excuse me","right":"Perdón"}]},
+
+  {"id":"ex-7","lessonId":"lesson-3","type":"multiple_choice","prompt":"How do you say 'My name is Ana'?","options":["Me llamo Ana","Soy hambre","Mucho gusto","Estoy bien"],"correctAnswer":"Me llamo Ana"},
+  {"id":"ex-8","lessonId":"lesson-3","type":"fill_blank","prompt":"Complete the phrase.","sentenceTemplate":"___ gusto means 'nice to meet you'.","options":["Mucho","Nada","Tengo"],"correctAnswer":"Mucho"},
+  {"id":"ex-9","lessonId":"lesson-3","type":"word_match","prompt":"Match intro phrases.","pairs":[{"left":"My name is","right":"Me llamo"},{"left":"Nice to meet you","right":"Mucho gusto"},{"left":"I am from","right":"Soy de"}]},
+
+  {"id":"ex-10","lessonId":"lesson-4","type":"multiple_choice","prompt":"Apple in Spanish is...","options":["Manzana","Plátano","Naranja","Agua"],"correctAnswer":"Manzana"},
+  {"id":"ex-11","lessonId":"lesson-4","type":"fill_blank","prompt":"Choose the missing word.","sentenceTemplate":"I want a banana: Quiero un ___.","options":["plátano","café","arroz"],"correctAnswer":"plátano"},
+  {"id":"ex-12","lessonId":"lesson-4","type":"word_match","prompt":"Match fruit vocabulary.","pairs":[{"left":"Orange","right":"Naranja"},{"left":"Grape","right":"Uva"},{"left":"Strawberry","right":"Fresa"}]},
+
+  {"id":"ex-13","lessonId":"lesson-5","type":"multiple_choice","prompt":"'Coffee' in Spanish is...","options":["Café","Té","Agua","Leche"],"correctAnswer":"Café"},
+  {"id":"ex-14","lessonId":"lesson-5","type":"fill_blank","prompt":"Complete your order.","sentenceTemplate":"Un ___, por favor.","options":["café","silla","calle"],"correctAnswer":"café"},
+  {"id":"ex-15","lessonId":"lesson-5","type":"word_match","prompt":"Match cafe words.","pairs":[{"left":"Tea","right":"Té"},{"left":"Milk","right":"Leche"},{"left":"Water","right":"Agua"}]},
+
+  {"id":"ex-16","lessonId":"lesson-6","type":"multiple_choice","prompt":"How do you ask for the bill?","options":["La cuenta, por favor","¿Dónde está el baño?","Tengo hambre","Buenas noches"],"correctAnswer":"La cuenta, por favor"},
+  {"id":"ex-17","lessonId":"lesson-6","type":"fill_blank","prompt":"Pick the right phrase.","sentenceTemplate":"I am hungry: Tengo ___.","options":["hambre","sed","frío"],"correctAnswer":"hambre"},
+  {"id":"ex-18","lessonId":"lesson-6","type":"word_match","prompt":"Match restaurant phrases.","pairs":[{"left":"Menu","right":"Menú"},{"left":"Table","right":"Mesa"},{"left":"Bill","right":"Cuenta"}]},
+
+  {"id":"ex-19","lessonId":"lesson-7","type":"multiple_choice","prompt":"'Where is the station?' translates to...","options":["¿Dónde está la estación?","¿Cuánto cuesta?","Tengo una reserva","Estoy perdido"],"correctAnswer":"¿Dónde está la estación?"},
+  {"id":"ex-20","lessonId":"lesson-7","type":"fill_blank","prompt":"Complete the sentence.","sentenceTemplate":"Turn right: Gira a la ___.","options":["derecha","izquierda","calle"],"correctAnswer":"derecha"},
+  {"id":"ex-21","lessonId":"lesson-7","type":"word_match","prompt":"Match direction words.","pairs":[{"left":"Left","right":"Izquierda"},{"left":"Right","right":"Derecha"},{"left":"Straight","right":"Recto"}]},
+
+  {"id":"ex-22","lessonId":"lesson-8","type":"multiple_choice","prompt":"How do you say 'I have a reservation'?","options":["Tengo una reserva","Necesito ayuda","Estoy cansado","Quiero comer"],"correctAnswer":"Tengo una reserva"},
+  {"id":"ex-23","lessonId":"lesson-8","type":"fill_blank","prompt":"Choose the missing word.","sentenceTemplate":"A room, please: Una ___, por favor.","options":["habitación","puerta","silla"],"correctAnswer":"habitación"},
+  {"id":"ex-24","lessonId":"lesson-8","type":"word_match","prompt":"Match hotel terms.","pairs":[{"left":"Key","right":"Llave"},{"left":"Room","right":"Habitación"},{"left":"Reception","right":"Recepción"}]},
+
+  {"id":"ex-25","lessonId":"lesson-9","type":"multiple_choice","prompt":"How do you say 'Help!'?","options":["¡Ayuda!","¡Salud!","¡Vamos!","¡Bien!"],"correctAnswer":"¡Ayuda!"},
+  {"id":"ex-26","lessonId":"lesson-9","type":"fill_blank","prompt":"Complete the emergency phrase.","sentenceTemplate":"I need a doctor: Necesito un ___.","options":["médico","taxi","hotel"],"correctAnswer":"médico"},
+  {"id":"ex-27","lessonId":"lesson-9","type":"word_match","prompt":"Match emergency words.","pairs":[{"left":"Police","right":"Policía"},{"left":"Doctor","right":"Médico"},{"left":"Hospital","right":"Hospital"}]}
+]
