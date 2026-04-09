@@ -1,0 +1,11 @@
+[
+  {"id":"lesson-1","courseId":"spanish-starter","unitId":"unit-1","title":"Hello & Goodbye","order":1,"xpReward":15,"estimatedMinutes":4,"exerciseIds":["ex-1","ex-2","ex-3"]},
+  {"id":"lesson-2","courseId":"spanish-starter","unitId":"unit-1","title":"Polite Expressions","order":2,"xpReward":15,"estimatedMinutes":4,"exerciseIds":["ex-4","ex-5","ex-6"]},
+  {"id":"lesson-3","courseId":"spanish-starter","unitId":"unit-1","title":"Introduce Yourself","order":3,"xpReward":20,"estimatedMinutes":5,"exerciseIds":["ex-7","ex-8","ex-9"]},
+  {"id":"lesson-4","courseId":"spanish-starter","unitId":"unit-2","title":"Fruits & Snacks","order":4,"xpReward":20,"estimatedMinutes":5,"exerciseIds":["ex-10","ex-11","ex-12"]},
+  {"id":"lesson-5","courseId":"spanish-starter","unitId":"unit-2","title":"At the Cafe","order":5,"xpReward":20,"estimatedMinutes":5,"exerciseIds":["ex-13","ex-14","ex-15"]},
+  {"id":"lesson-6","courseId":"spanish-starter","unitId":"unit-2","title":"Restaurant Phrases","order":6,"xpReward":25,"estimatedMinutes":6,"exerciseIds":["ex-16","ex-17","ex-18"]},
+  {"id":"lesson-7","courseId":"spanish-starter","unitId":"unit-3","title":"Directions","order":7,"xpReward":25,"estimatedMinutes":6,"exerciseIds":["ex-19","ex-20","ex-21"]},
+  {"id":"lesson-8","courseId":"spanish-starter","unitId":"unit-3","title":"Hotel Check-in","order":8,"xpReward":25,"estimatedMinutes":6,"exerciseIds":["ex-22","ex-23","ex-24"]},
+  {"id":"lesson-9","courseId":"spanish-starter","unitId":"unit-3","title":"Emergency Basics","order":9,"xpReward":30,"estimatedMinutes":7,"exerciseIds":["ex-25","ex-26","ex-27"]}
+]
